@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Client Sphere CRM</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+
+  <aside class="sidebar">
+
+    <h1>Client Sphere</h1>
+
+    <ul>
+
+      <li>Dashboard</li>
+
+      <li>Leads</li>
+
+      <li>Clients</li>
+
+      <li>Analytics</li>
+
+      <li>Settings</li>
+
+    </ul>
+
+  </aside>
+
+  <!-- MAIN -->
+
+  <main class="main-content">
+
+    <!-- TOP -->
+
+    <div class="top-bar">
+
+      <h2>Lead Management Dashboard</h2>
+
+      <button id="addLeadBtn">
+        + Add Lead
+      </button>
+
+    </div>
+
+    <!-- STATS -->
+
+    <div class="stats-container">
+
+      <div class="stat-card">
+
+        <h3>Total Leads</h3>
+
+        <p id="totalLeads">0</p>
+
+      </div>
+
+      <div class="stat-card">
+
+        <h3>Contacted</h3>
+
+        <p id="contactedLeads">0</p>
+
+      </div>
+
+      <div class="stat-card">
+
+        <h3>Converted</h3>
+
+        <p id="convertedLeads">0</p>
+
+      </div>
+
+    </div>
+
+    <!-- TABLE -->
+
+    <div class="table-container">
+
+      <table>
+
+        <thead>
+
+          <tr>
+
+            <th>Name</th>
+
+            <th>Email</th>
+
+            <th>Status</th>
+
+            <th>Actions</th>
+
+          </tr>
+
+        </thead>
+
+        <tbody id="leadTable">
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+  </main>
+
+  <!-- MODAL -->
+
+  <div class="modal" id="leadModal">
+
+    <div class="modal-content">
+
+      <h2>Add New Lead</h2>
+
+      <form id="leadForm">
+
+        <input type="text" id="name" placeholder="Client Name" required>
+
+        <input type="email" id="email" placeholder="Client Email" required>
+
+        <select id="status">
+
+          <option value="New">New</option>
+
+          <option value="Contacted">Contacted</option>
+
+          <option value="Converted">Converted</option>
+
+        </select>
+
+        <button type="submit">
+          Save Lead
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
